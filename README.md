@@ -84,13 +84,8 @@ I recently researched how Linux blocks work for the flcarve tool, and a few days
 
 ### Pioneers & Researchers I Like
 * **Kris Kaspersky** - *special mention*. A true legend of reverse engineering and the low level scene
+* **Google Project Zero**
 * **Dennis Ritchie, Brian Kernighan & Ken Thompson**
 * **Richard Stallman & Linus Torvalds**
 * **PortSwigger Security Research Team**
-* **Jann Horn**
-* **Gynvael Coldwind**
-* **0vercl0k (Axel Souchet)**
-* **j00ru (Mateusz Jurczyk)**
-* **Rana Khalil**
-
 
